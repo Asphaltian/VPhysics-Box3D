@@ -33,7 +33,7 @@ public:
 
 	void ParallelFor( int nCount, const std::function<void( int nIndex, int nTask )> &function );
 
-	static void *EnqueueTask( b3TaskCallback *pCallback, void *pTaskContext, void *pUserContext, const char *pName );
+	static void *EnqueueTask( b3TaskCallback *pCallback, void *pTaskContext, void *pUserContext, b3TaskType nType );
 	static void FinishTask( void *pUserTask, void *pUserContext );
 
 private:

@@ -66,7 +66,7 @@ CTaskPool::~CTaskPool()
 		worker.join();
 }
 
-void *CTaskPool::EnqueueTask( b3TaskCallback *pCallback, void *pTaskContext, void *pUserContext, const char * )
+void *CTaskPool::EnqueueTask( b3TaskCallback *pCallback, void *pTaskContext, void *pUserContext, b3TaskType )
 {
 	return static_cast<CTaskPool *>( pUserContext )->Enqueue( pCallback, pTaskContext );
 }
